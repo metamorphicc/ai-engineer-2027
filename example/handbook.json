@@ -1,0 +1,62 @@
+[
+  {
+    "id": "CAM-1",
+    "current": false,
+    "title": "How long can I keep a camera?",
+    "text": "The camera loan period is 14 days."
+  },
+  {
+    "id": "CAM-2",
+    "current": true,
+    "title": "Camera loan duration",
+    "text": "Cameras are due back in 3 days."
+  },
+  {
+    "id": "CAM-3",
+    "current": true,
+    "title": "Camera renewals",
+    "text": "Camera loans cannot be renewed."
+  },
+  {
+    "id": "LAP-1",
+    "current": true,
+    "title": "Laptop loan duration",
+    "text": "Laptops are due back in 7 days."
+  },
+  {
+    "id": "LAP-2",
+    "current": true,
+    "title": "Laptop renewals",
+    "text": "You may renew a laptop once before the due date."
+  },
+  {
+    "id": "LIB-1",
+    "current": true,
+    "title": "Library weekend opening hours",
+    "text": "On Saturday the library opens at 10 am. It is closed on Sunday."
+  },
+  {
+    "id": "LIB-2",
+    "current": true,
+    "title": "Library weekday opening hours",
+    "text": "The library opens at 8 am Monday through Friday."
+  },
+  {
+    "id": "CARD-1",
+    "current": true,
+    "title": "Lost library card replacement",
+    "text": "A replacement library card costs $4."
+  },
+  {
+    "id": "WIFI-1",
+    "current": true,
+    "title": "Guest wifi access",
+    "text": "Guests can request a wifi code at the desk."
+  },
+  {
+    "id": "ROOM-1",
+    "current": true,
+    "title": "Study room booking limit",
+    "text": "You can reserve a study room for up to 2 hours a day."
+  }
+]

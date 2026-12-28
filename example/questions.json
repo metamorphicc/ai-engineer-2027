@@ -1,0 +1,92 @@
+[
+  {
+    "case": "Q01",
+    "question": "How long can I keep a camera?",
+    "expected": "CAM-2"
+  },
+  {
+    "case": "Q02",
+    "question": "Camera loan duration?",
+    "expected": "CAM-2"
+  },
+  {
+    "case": "Q03",
+    "question": "Can I renew my camera?",
+    "expected": "CAM-3"
+  },
+  {
+    "case": "Q04",
+    "question": "Can I renew my laptop?",
+    "expected": "LAP-2"
+  },
+  {
+    "case": "Q05",
+    "question": "How long is a laptop loan?",
+    "expected": "LAP-1"
+  },
+  {
+    "case": "Q06",
+    "question": "When does the library open on Sunday?",
+    "expected": "LIB-1"
+  },
+  {
+    "case": "Q07",
+    "question": "What are your weekday opening hours?",
+    "expected": "LIB-2"
+  },
+  {
+    "case": "Q08",
+    "question": "I lost my library card. What does a replacement cost?",
+    "expected": "CARD-1"
+  },
+  {
+    "case": "Q09",
+    "question": "Do guests get wifi?",
+    "expected": "WIFI-1"
+  },
+  {
+    "case": "Q10",
+    "question": "What is the study room booking limit?",
+    "expected": "ROOM-1"
+  },
+  {
+    "case": "Q11",
+    "question": "When is my notebook computer due?",
+    "expected": "LAP-1"
+  },
+  {
+    "case": "Q12",
+    "question": "What time do you open on Saturday?",
+    "expected": "LIB-1"
+  },
+  {
+    "case": "Q13",
+    "question": "Do you have parking?",
+    "expected": null
+  },
+  {
+    "case": "Q14",
+    "question": "Where is the cafe?",
+    "expected": null
+  },
+  {
+    "case": "Q15",
+    "question": "What does a camera cost?",
+    "expected": null
+  },
+  {
+    "case": "Q16",
+    "question": "Can I bring a dog?",
+    "expected": null
+  },
+  {
+    "case": "Q17",
+    "question": "How do I print in color?",
+    "expected": null
+  },
+  {
+    "case": "Q18",
+    "question": "Do you lend microphones?",
+    "expected": null
+  }
+]
